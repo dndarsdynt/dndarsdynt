@@ -25,12 +25,27 @@ Available for freelance web development projects (front-end builds, interactive 
 | [mina-cikal-web-teori](https://github.com/dndarsdynt/mina-cikal-web-teori) | HTML5, CSS3, Vanilla JavaScript | Modular multi-page front-end prototype for Mina Cikal ordering and OpenStreetMap Nominatim address geocoding. | - |
 | [mina-cikal](https://github.com/dndarsdynt/mina-cikal) | Java Swing, JDBC, MySQL/MariaDB, JasperReports 7 | Desktop hatchery management app with BCrypt authentication, role-based access, transaction records, and PDF reporting. | - |
 
+## Team & Collaborative Work (Private)
+
+### Multi-App Service Platform (Private Repository)
+
+**Stack:** TypeScript, Turborepo, Bun, ElysiaJS, TanStack Start, shadcn
+
+Contributed 5 merged pull requests (November to December 2026) in a production team monorepo:
+
+- Built the customer notification center and web push notifications feature
+- Migrated `customer_web` API calls to Eden and `authClient`
+- Fixed an admin order complaint API response to return full complaint details on resolve
+- Resolved QA bugs across same-day cutoff handling, manual payout rejection, upload fallback, voucher claims, card overflow, and wallet toast feedback
+
+*(Source code and organization details are omitted because the repository is private.)*
+
 ## Core Stack
 
-- **Front-end:** React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Framer Motion, Three.js, Vite
-- **Back-end & Real-time:** Node.js, Socket.IO, PHP 8.2, Laravel 12
+- **Front-end:** React, TypeScript, TanStack Start, JavaScript, HTML5, CSS3, Tailwind CSS, shadcn/ui, Framer Motion, Three.js, Vite
+- **Back-end & Real-time:** Node.js, Bun, ElysiaJS, Socket.IO, PHP 8.2, Laravel 12
 - **Desktop & Data:** Java Swing, JDBC, MySQL/MariaDB, JasperReports
-- **Testing & Deployment:** Vitest, Testing Library, PWA / Service Workers, Vercel, Render, Docker
+- **Testing & Tooling:** Vitest, Testing Library, Turborepo, PWA / Service Workers, Vercel, Render, Docker
 
 ## Contact
 
